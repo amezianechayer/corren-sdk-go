@@ -1,0 +1,8 @@
+var $amount: monetary
+var $client: account
+var $bank:   account
+
+transfer $amount (
+  from $client
+  to   $bank
+)

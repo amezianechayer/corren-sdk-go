@@ -1,0 +1,7 @@
+// Mourabaha — étape 2 : la banque revend le bien au client (prix + markup)
+// Variables requises : $amount (prix total avec markup), $bank, $client
+
+transfer [$asset $amount] (
+  from $bank
+  to   $client
+)

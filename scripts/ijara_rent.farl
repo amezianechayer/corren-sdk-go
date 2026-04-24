@@ -1,0 +1,13 @@
+var $rent_amount:   monetary
+var $capital_ratio: portion
+var $client:        account
+var $bank_capital:  account
+var $bank_income:   account
+
+transfer $rent_amount (
+  from $client
+  to {
+    $capital_ratio to $bank_capital
+    remaining      to $bank_income
+  }
+)

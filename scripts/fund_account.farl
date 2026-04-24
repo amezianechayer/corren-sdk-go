@@ -1,0 +1,7 @@
+var $amount:  monetary
+var $account: account
+
+transfer $amount (
+  from @world
+  to   $account
+)

@@ -1,0 +1,13 @@
+var $total_profit: monetary
+var $bank_ratio:   portion
+var $pool:         account
+var $bank:         account
+var $client:       account
+
+transfer $total_profit (
+  from $pool
+  to {
+    $bank_ratio to $bank
+    remaining   to $client
+  }
+)
